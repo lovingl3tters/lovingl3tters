@@ -10,12 +10,15 @@ i am an adult. im mainly afk or sitting with my friends as i dont play alone oft
 
 <a href="https://github.com/ship-town"> @ship-town </a> - Num.1 Fedorashades + Polymafia shipper!
 
-<a href="https://github.com/pt-ship-nominations"> @pt-ship-nominations </a> - as ponytown's PizzaFedoraShades🍕🎩😎 rarepair with my friends <3/p
+<a href="https://github.com/pt-ship-nominations"> @pt-ship-nominations </a> - ponytown's PizzaFedoraShades🍕🎩😎 rarepair with my friends <3/p
 
 <a href="https://github.com/pt-of-forsaken"> @pt-of-forsaken </a> - as #2 fedorapizzashades shipper (MafxElliotxCaporegime)☆(ﾉ◕ヮ◕)ﾉ*
 
+<a href="https://github.com/SPECTERS-PUPPETS"> @SPECTERS-PUPPETS </a> - as #2 fan of Pizzashades (Forsaken) !
 
 <a href="https://github.com/fans-town"> @fans-town </a> - Mafialing's biggest fan
+
+--- 
 
 <a href="https://github.com/ponytown-nominations"> @ponytown-nominations </a> - Pony Town's CAPOREGIME
 
@@ -29,7 +32,11 @@ i am an adult. im mainly afk or sitting with my friends as i dont play alone oft
 
 <a href="https://github.com/ponychievements"> @ponychievements </a> - Ponytown’s Caporegime !
 
-<a href="https://github.com/pt-of-forsaken"> @pt-of-forsaken </a> as ponytowns CaporgimeΣ(･o･;)
+<a href="https://github.com/pt-of-forsaken"> @pt-of-forsaken </a> - ponytowns CaporgimeΣ(･o･;)
+
+<a href="https://github.com/Bunny-town"> @Bunny-town </a> - Bunnytown's Caporegime (Forsaken) ! ݁ ˖Ი𐑼⋆
+
+<a href="https://github.com/SPECTERS-PUPPETS"> @SPECTERS-PUPPETS </a> - Ponytown's Caporegime (Forsaken) !
 </details>
 
 
